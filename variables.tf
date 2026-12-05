@@ -34,6 +34,11 @@ variable "ingress_rules" {
   }))
   nullable = false
 }
+variable "instance_name" {
+  description = "Name of the Jenkins EC2 instance"
+  type        = string
+}
+
 # -------------------------Jenkins file variables-------------------
 variable "fileName" { type = string }
 variable "filePermission" { type = string }
